@@ -25,6 +25,14 @@ import {
   type VideoReferenceMode,
   type VideoReferenceModeUpload,
 } from '../video-reference-capability';
+import {
+  resolveVideoAspectRatioOptions,
+  resolveVideoDurationCapability,
+  snapVideoAspectRatio,
+  snapVideoDuration,
+  type VideoDurationCapability,
+  type VideoGenerationAspectRatio,
+} from '../video-generation-capability';
 import type { VideoGenerationPanelProps } from '../video-generation-panel-types';
 import { VideoGenerationModePopup } from './VideoGenerationModePopup';
 
@@ -71,6 +79,31 @@ export function VideoGenerationPanel({
   useEffect(() => {
     setConfig((current) => reconcileSdkworkGenerationAssetConfig(current, 'video'));
   }, []);
+
+  // The composer must only carry values the dispatch layer accepts: a vendor
+  // with a discrete duration set rejects the default 5s, and OpenAI rejects
+  // 1:1. Snapping on every model change keeps the submitted parameters valid.
+  useEffect(() => {
+    const duration = resolveVideoDurationCapability(selectedModel);
+    const aspectRatios = resolveVideoAspectRatioOptions(selectedModel);
+    setConfig((current) => {
+      const videoMode = current.videoMode
+        ?? createDefaultSdkworkGenerationAssetConfig('video').videoMode;
+      if (!videoMode) {
+        return current;
+      }
+      const nextDuration = snapVideoDuration(videoMode.duration, duration);
+      const nextAspectRatio = snapVideoAspectRatio(videoMode.aspectRatio, aspectRatios);
+      if (nextDuration === videoMode.duration && nextAspectRatio === videoMode.aspectRatio) {
+        return current;
+      }
+      return updateSdkworkGenerationVideoModeConfig(current, {
+        ...videoMode,
+        duration: nextDuration,
+        aspectRatio: nextAspectRatio,
+      });
+    });
+  }, [selectedModel]);
 
   useEffect(() => () => {
     referenceAssetUrlsRef.current.forEach((url) => URL.revokeObjectURL(url));
@@ -178,9 +211,11 @@ export function VideoGenerationPanel({
       </div>
 
       <VideoGenerationBottomBar
+        aspectRatios={resolveVideoAspectRatioOptions(selectedModel)}
         canSubmit={canSubmit}
         config={config}
         creditEstimate={creditEstimate}
+        duration={resolveVideoDurationCapability(selectedModel)}
         onChangeConfig={setConfig}
         onSubmit={handleSubmit}
         submitting={submitting}
@@ -190,16 +225,20 @@ export function VideoGenerationPanel({
 }
 
 function VideoGenerationBottomBar({
+  aspectRatios,
   canSubmit,
   config,
   creditEstimate,
+  duration,
   onChangeConfig,
   onSubmit,
   submitting,
 }: {
+  aspectRatios: readonly VideoGenerationAspectRatio[];
   canSubmit: boolean;
   config: SdkworkGenerationAssetConfig;
   creditEstimate: SdkworkGenerationCreditEstimate;
+  duration: VideoDurationCapability;
   onChangeConfig: (config: SdkworkGenerationAssetConfig) => void;
   onSubmit: () => Promise<void>;
   submitting: boolean;
@@ -211,8 +250,10 @@ function VideoGenerationBottomBar({
     <div className="z-30 shrink-0" title={estimateDetail}>
       {config.videoMode ? (
         <VideoGenerationModePopup
+          aspectRatios={aspectRatios}
           canGenerate={canSubmit}
           config={config.videoMode}
+          duration={duration}
           isGenerating={submitting}
           onChangeConfig={(videoConfig) => onChangeConfig(updateSdkworkGenerationVideoModeConfig(config, videoConfig))}
           onGenerate={onSubmit}

@@ -28,7 +28,6 @@
     "@sdkwork/generations-pc-asset-config": "workspace:*",
     "@sdkwork/generations-pc-studio": "workspace:*",
     "lucide-react": "catalog:",
-    "react": "catalog:",
     "react-i18next": "catalog:"
   },
   "peerDependencies": {

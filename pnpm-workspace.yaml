@@ -42,10 +42,14 @@ packages:
   - "../sdkwork-image/apps/sdkwork-image-pc/packages/sdkwork-image-pc-generation"
   - "../sdkwork-models/apps/sdkwork-models-pc/packages/sdkwork-models-pc-picker"
   - "../sdkwork-music/apps/sdkwork-music-pc/packages/sdkwork-music-pc-generation"
+  - "../sdkwork-appbase/packages/common/foundation/sdkwork-appbase-component-core"
+  - "../sdkwork-iam/apps/sdkwork-iam-common/packages/sdkwork-iam-desktop-auth"
+  - "../sdkwork-ui/sdkwork-ui-mobile-react"
+  - "../sdkwork-app-topology"
 
 catalog:
-  react: ^19.2.8
-  react-dom: ^19.2.8
+  react: ^19.3.1
+  react-dom: ^19.3.1
   "@types/react": ^19.2.14
   "@types/react-dom": ^19.2.3
   typescript: ^6.0.2

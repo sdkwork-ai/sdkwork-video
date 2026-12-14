@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "birdcoder",
+    "domain": "birdcoder.com",
+    "bindingSha256": "50d5dfd40433f2a6d35ea88a7e6dae1de7580be4e6e35c1a82c95e2bdb1c64b1",
+    "bindingPath": "etc/oem/birdcoder/oem.json"
+  },
+  "files": [
+    {
+      "file": "birdcoder.com.sdkwork-video-flutter-mobile.cloud.demo.json",
+      "format": "flutter",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "flutter-android",
+      "sha256": "1b6134815f3537ec07e23eaa623d20d36afffa7f24abceb59d62b3547781148e",
+      "surfaceId": "sdkwork-video-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-flutter-mobile.cloud.development.json",
+      "format": "flutter",
+      "profileId": "cloud.development",
+      "runtimeTarget": "flutter-android",
+      "sha256": "34104a52b30f55551d21f89e0da68187847abc5c334626238f41500b7cce6698",
+      "surfaceId": "sdkwork-video-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-flutter-mobile.cloud.production.json",
+      "format": "flutter",
+      "profileId": "cloud.production",
+      "runtimeTarget": "flutter-android",
+      "sha256": "62a9ac5afbbe7603164bb8398602556480986cc56b47c323211becb7cf678998",
+      "surfaceId": "sdkwork-video-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-flutter-mobile.cloud.staging.json",
+      "format": "flutter",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "flutter-android",
+      "sha256": "c0c6959150d2a378f0b73fe94c50df5e42d7f80fa6f97ea07fc12c18abdd7774",
+      "surfaceId": "sdkwork-video-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-flutter-mobile.cloud.test.json",
+      "format": "flutter",
+      "profileId": "cloud.test",
+      "runtimeTarget": "flutter-android",
+      "sha256": "50ce835f938a8d56e0f3c7885e94dd2b192e2d4323cff30e19411a27a3c5a7d1",
+      "surfaceId": "sdkwork-video-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-flutter-mobile.standalone.demo.json",
+      "format": "flutter",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "flutter-android",
+      "sha256": "9dc55e330556191a79ee02084dd02a403bc62e94d78594da87436049070d0c89",
+      "surfaceId": "sdkwork-video-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-flutter-mobile.standalone.development.json",
+      "format": "flutter",
+      "profileId": "standalone.development",
+      "runtimeTarget": "flutter-android",
+      "sha256": "8f4c5ee9294a73bc853c52bd50e5985688b20ecb9791c6ebd20b229b954fbe07",
+      "surfaceId": "sdkwork-video-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-flutter-mobile.standalone.production.json",
+      "format": "flutter",
+      "profileId": "standalone.production",
+      "runtimeTarget": "flutter-android",
+      "sha256": "dc4a8d8ef5ac5ddfefbd5116e2968df9e1833b1c56437e5bece64ca9c40236ba",
+      "surfaceId": "sdkwork-video-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-flutter-mobile.standalone.staging.json",
+      "format": "flutter",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "flutter-android",
+      "sha256": "f2e2b312adc021f922e8ba9292068159d1db81fc6117653c51f94f3abc3830ff",
+      "surfaceId": "sdkwork-video-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-flutter-mobile.standalone.test.json",
+      "format": "flutter",
+      "profileId": "standalone.test",
+      "runtimeTarget": "flutter-android",
+      "sha256": "f78e8ae1dd929ff3b163552786cfaf8ef66506b3551a80559c41a2f3e9960f66",
+      "surfaceId": "sdkwork-video-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-h5.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "4c516f56756c69ce54c40a9433b723b245887aa07d97cd3ebc0739bbc4375f9d",
+      "surfaceId": "sdkwork-video-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-h5.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "7dfadb2543227955eab21cb0cd34f731a59dd6739e9f68c5d54eb234ccf49a59",
+      "surfaceId": "sdkwork-video-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-h5.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "a981aa15e17687e037ed83fe6d80d9a1929b7241b5b8a3029b71fccc9bf6328d",
+      "surfaceId": "sdkwork-video-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-h5.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "7cca2ebb315cc9034b0ac068c63163b7d8892dbf10dd03090e075f68aea8c040",
+      "surfaceId": "sdkwork-video-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-h5.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "771fe89bf46868fbc18e52e34515c6dd261bcd1e85b3856e895ef9f8b8d9d920",
+      "surfaceId": "sdkwork-video-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-h5.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "34a99049563ee2f2cd426b66e341b48f81d7101a2e6eab293106f2919c1d1382",
+      "surfaceId": "sdkwork-video-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-h5.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "2e5dabd047ff153e5ce48c7e086c37ef019db3ebe5468e4c13dbb5d53ec9ec17",
+      "surfaceId": "sdkwork-video-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-h5.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "347200b3f1a6fb810ca2e1be1e952c5ff76a7713b321b8ef853f81a2ad02c729",
+      "surfaceId": "sdkwork-video-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-h5.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "864e2951ac8ecef99b429423782fa29edaad3cf9a0c7e98ba61099a1c8d7e519",
+      "surfaceId": "sdkwork-video-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-h5.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "25c4b7422897e0e211f6a429eca876f13c0c837c44ff98de5c2a243a2b78efac",
+      "surfaceId": "sdkwork-video-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "ca26ca3919558c40fad4afdd275e287974e34c244a9b36f05b718144bad8c1c2",
+      "surfaceId": "sdkwork-video-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "51a9206a5de2aa7fbefb292487b9c71432d0162d7283a10f5380e38334bbfae5",
+      "surfaceId": "sdkwork-video-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "5b36d2aa298226e525ac141371d2b98ddae0478d2e0fbff0442a79f38ebda054",
+      "surfaceId": "sdkwork-video-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "8769c225cb5bd56daad40c53f0bf1c099ad5d08215d4ef89d448b5bf7b711185",
+      "surfaceId": "sdkwork-video-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "7e22f88c5cadd352d24eafc2e37dad6e3a6e3947975739a294a54924f6b77391",
+      "surfaceId": "sdkwork-video-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "34e3648062943ac5b521dcd139f935393723ddda23a79d71e4bce759465ec839",
+      "surfaceId": "sdkwork-video-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "fcdc09dfc68a1f3a5aa78ac76923f8f5f5ad0f087a11ca297785d313894cf1f0",
+      "surfaceId": "sdkwork-video-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "cd788daca688d4edcb281f3478a501e85487f4d8d9bea24a67f57c9275e2ce68",
+      "surfaceId": "sdkwork-video-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "12c3815336fbb1d069fdf76913f7bb5dc0ccf49e1cc64a7858a54dbe1c79dea4",
+      "surfaceId": "sdkwork-video-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-video-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "572b7fa1c5e86bb834d495b3b1a5a5700e5211175c6d49c76e317beeb7c6486e",
+      "surfaceId": "sdkwork-video-pc"
+    }
+  ]
+}
